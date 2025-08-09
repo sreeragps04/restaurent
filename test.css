@@ -1,0 +1,71 @@
+.box1{
+    height: 700px;
+    width: 100%;
+    background-image:url(rest.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;}
+    .div1{
+        font-size: 25px;
+        margin-left: 400px;
+        font-weight: bold;
+        color: cornsilk;
+        ;
+    }
+    .div2{
+        margin-left: 650px;
+        height: 50px;
+        width: 200px;
+        border-radius: 10px;
+        color: rgb(0, 0, 0);
+        background-color: rgb(186, 179, 122);
+
+    }
+    H2{
+        font-weight: 900;
+        margin-left: 650px;
+        margin-top: 100px;
+        color: seashell;
+
+    }.box2{
+    height: 700px;
+    width: 100%;
+background-color: aliceblue;}
+.int{
+    display: flex;
+}
+.int1{height: 400px;
+    width: 400px;
+    background-image: url(pizza.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-left: 120px;
+    display: flex;
+
+}
+.int2{height: 400px;
+    width: 400px;
+    background-image: url(burg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+margin-left: 30px;
+}.int3{height: 400px;
+    width: 400px;
+    background-image: url(fried.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+margin-left: 30px;
+}
+.class{
+    display: flex;
+}
+.class1{
+    margin-left: 120px;
+}.class2{
+    margin-left: 140px;
+}
